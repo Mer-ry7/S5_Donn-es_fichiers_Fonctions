@@ -1,9 +1,14 @@
-# Vérifier ses modifications 
-- git diff
+# 1. Vérifier les fichiers modifiés
+git status
 
-# Quels fichiers sont modifiés ?
- - git status
-# Quel est le contenu exact des modifications ?
- - git diff
+# 2. Examiner le contenu exact des modifications 
+git diff
+# 3. Préparer le livrable
+git add article.php
 
-# test modifications
+# 4. Enregistrer le travail
+git commit -m "feat: ajout de la fonction de calcul du temps de lecture"
+
+
+# 5. Vérifier le résultat
+git status

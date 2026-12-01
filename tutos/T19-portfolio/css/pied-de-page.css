@@ -1,0 +1,50 @@
+
+.project-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.status {
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    flex-wrap: nowrap;
+    background: #fff3cd;
+    color: #856404;
+}
+
+
+.details-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 22px;
+    background: #222;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    margin-left: 80px;
+
+}
+
+.details-btn:hover {
+    background: #555;
+    transform: translateY(-2px);
+}
+
+
+
+footer {
+    padding: 24px;
+    text-align: center;
+    background: white;
+    border-top: 1px solid #f3d3e3;
+}
+
+footer p {
+    margin: 0;
+}
