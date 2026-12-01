@@ -5,7 +5,7 @@ function calculerMoyenne(notes) {
       somme += notes[i];
    }
 
-   return somme / notes.length;
+   return somme + notes.length;
 }
 
 let groupeA = [12, 14, 16];
