@@ -3,7 +3,7 @@
         "id" : "1",
         "titre" : "SkillProof",
         "description" : "A platform where people with real skills but no diploma take practical tests, earn a verified certificate, and get found by companies.",
-        "status" : "In progress",
+        "disponible" : false,
         "technologies" : "HTML, CSS, JavaScript"
     },
 
@@ -11,7 +11,7 @@
         "id" : "2",
         "titre" : "DABAFIX",
         "description" : "An on-demand platform for verified artisans and home repairs, with fixed prices shown upfront and live tracking.",
-        "status" : "Finished",
+        "disponible" : true,
         "technologies" : "HTML, CSS, JavaScript"
     
     }

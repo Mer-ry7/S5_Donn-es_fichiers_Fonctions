@@ -61,11 +61,8 @@
                     <div class="project-header">
                         <h3><?= htmlspecialchars($project['titre']) ?></h3>
                         <span class="status">
-                            <?php if($project['status'] == 'In Progress'): ?>
-                                In Progress 
-                            <?php else: ?>
-                                Finished
-                            <?php endif; ?>
+                            <?= htmlspecialchars(get_status($project)) ?>
+                          
                         </span>
                     </div>
                     <p>
