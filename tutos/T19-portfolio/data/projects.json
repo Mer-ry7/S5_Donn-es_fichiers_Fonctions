@@ -1,16 +1,18 @@
 [
     {
-        "id": "1",
-        "titre": "SkillProof",
-        "status": "In Progress",
-        "description": "A platform where people with real skills but no diploma take practical tests, earn a verified certificate, and get found by companies.",
-        "technologies": "HTML, CSS, JavaScript"
+        "id" : "1",
+        "titre" : "SkillProof",
+        "description" : "A platform where people with real skills but no diploma take practical tests, earn a verified certificate, and get found by companies.",
+        "status" : "In progress",
+        "technologies" : "HTML, CSS, JavaScript"
     },
+
     {
-        "id": "2",
-        "titre": "DABAFIX",
-        "status": "Finished",
-        "description": "An on-demand platform for verified artisans and home repairs, with fixed prices shown upfront and live tracking.",
-        "technologies": "HTML, CSS, JavaScript"
-    }      
-]            
+        "id" : "2",
+        "titre" : "DABAFIX",
+        "description" : "An on-demand platform for verified artisans and home repairs, with fixed prices shown upfront and live tracking.",
+        "status" : "Finished",
+        "technologies" : "HTML, CSS, JavaScript"
+    
+    }
+]
