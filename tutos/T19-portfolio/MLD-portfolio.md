@@ -12,7 +12,7 @@ Table : COMPETENCE
 ------------------
 id_competence (PK)
 nom
-id_profil (FK)
+id_profi (FK)
 
 
 Table : PROJET
